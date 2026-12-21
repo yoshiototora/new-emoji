@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Correction</title>
+  <!-- speech bubble -->
+  <path d="M30 18 H98 A18 18 0 0 1 116 36 V74 A18 18 0 0 1 98 92 H54 L28 112 L34 92 H30 A18 18 0 0 1 12 74 V36 A18 18 0 0 1 30 18 Z"
+        fill="#FFFFFF" stroke="#333333" stroke-width="6" stroke-linejoin="round"/>
+  <!-- words before and after the gap -->
+  <line x1="28" y1="48" x2="50" y2="48" stroke="#9E9E9E" stroke-width="7" stroke-linecap="round"/>
+  <line x1="78" y1="48" x2="100" y2="48" stroke="#9E9E9E" stroke-width="7" stroke-linecap="round"/>
+  <!-- red caret: "insert a word here" -->
+  <polyline points="50,76 64,52 78,76" fill="none" stroke="#E53935" stroke-width="9"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

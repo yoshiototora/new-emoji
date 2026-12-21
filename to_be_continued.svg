@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>To Be Continued</title>
+  <!-- speech bubble -->
+  <path d="M30 14 H98 A18 18 0 0 1 116 32 V66 A18 18 0 0 1 98 84 H54 L28 104 L34 84 H30 A18 18 0 0 1 12 66 V32 A18 18 0 0 1 30 14 Z"
+        fill="#FFFFFF" stroke="#333333" stroke-width="6" stroke-linejoin="round"/>
+  <!-- three dots: "I'm still typing" -->
+  <circle cx="42" cy="49" r="7" fill="#333333"/>
+  <circle cx="64" cy="49" r="7" fill="#333333"/>
+  <circle cx="86" cy="49" r="7" fill="#333333"/>
+  <!-- blue arrow: "more is coming" -->
+  <line x1="62" y1="110" x2="104" y2="110" stroke="#1E88E5" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="100,97 120,110 100,123" fill="#1E88E5" stroke="#1E88E5" stroke-width="4" stroke-linejoin="round"/>
+</svg>
