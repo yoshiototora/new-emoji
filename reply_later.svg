@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Reply Later</title>
+  <!-- speech bubble (same shape as the other emoji) -->
+  <path d="M30 18 H98 A18 18 0 0 1 116 36 V74 A18 18 0 0 1 98 92 H54 L28 112 L34 92 H30 A18 18 0 0 1 12 74 V36 A18 18 0 0 1 30 18 Z"
+        fill="#FFFFFF" stroke="#333333" stroke-width="6" stroke-linejoin="round"/>
+  <!-- grey check mark: "I read it" -->
+  <polyline points="34,54 48,68 74,40" fill="none" stroke="#9E9E9E" stroke-width="9"
+            stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- blue clock: "I'll reply later" -->
+  <circle cx="96" cy="94" r="24" fill="#FFFFFF" stroke="#1E88E5" stroke-width="7"/>
+  <polyline points="96,80 96,94 106,100" fill="none" stroke="#1E88E5" stroke-width="6"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
